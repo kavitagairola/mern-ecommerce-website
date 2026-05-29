@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useContext } from "react";
+import { CartContext } from "../../context/CartContext";
 
 import {
   FiSearch,
@@ -11,6 +13,7 @@ import {
 } from "react-icons/fi";
 
 const Navbar = () => {
+  const { cartItems } = useContext(CartContext);
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -27,9 +30,9 @@ const Navbar = () => {
       </div>
 
       {/* Navbar */}
-      <nav className="sticky top-0 z-50 bg-white border-b border-[#EFE5E5] shadow-sm">
+      <nav className="sticky top-0 z-[999] bg-white border-b border-[#EFE5E5] shadow-sm w-full">
 
-        <div className="max-w-[1400px] mx-auto px-5 lg:px-10 py-5 flex items-center justify-between">
+        <div className="max-w-[1400px] mx-auto px-5 lg:px-10 py-4 flex items-center justify-between">
 
           {/* Logo */}
           <Link to="/">
@@ -78,8 +81,16 @@ const Navbar = () => {
             <FiHeart className="cursor-pointer hover:text-[#E9899E] transition" />
 
             <div className="relative">
-              <FiShoppingBag className="cursor-pointer hover:text-[#E9899E] transition" />
+              
+<div className="relative cursor-pointer">
+  <FiShoppingBag className="text-2xl" />
 
+  {cartItems.length > 0 && (
+    <span className="absolute -top-2 -right-2 bg-[#E9899E] text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+      {cartItems.length}
+    </span>
+  )}
+</div>
               <span className="absolute -top-2 -right-2 bg-[#E9899E] text-white text-[10px] rounded-full w-5 h-5 flex items-center justify-center">
                 0
               </span>

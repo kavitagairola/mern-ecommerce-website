@@ -6,7 +6,7 @@ import Cart from "../pages/user/Cart";
 import Login from "../pages/user/Login";
 import Signup from "../pages/user/Signup";
 import NotFound from "../pages/user/NotFound";
-
+import ProductDetails from "../pages/user/ProductDetails";
 const AppRoutes = () => {
   return (
     <Routes>
@@ -17,6 +17,7 @@ const AppRoutes = () => {
       <Route path="/signup" element={<Signup />} />
 
       <Route path="*" element={<NotFound />} />
+      <Route path="/product/:id" element={<ProductDetails />} />
     </Routes>
   );
 };

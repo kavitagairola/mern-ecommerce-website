@@ -53,16 +53,15 @@ const BestSeller = () => {
         </div>
 
         {/* Cards */}
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8">
 
           {bestSellerData.map((item) => (
             <div
               key={item.id}
-              className="bg-white rounded-[35px] overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group"
-            >
+className="bg-white rounded-[35px] overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 group border border-transparent hover:border-[#F3D3D8]"         >
 
               {/* Image */}
-              <div className="bg-[#FCEBEC] h-[320px] flex justify-center items-center p-8 overflow-hidden">
+              <div className="bg-[#FCEBEC] h-[260px] md:h-[300px] lg:h-[320px] flex justify-center items-center p-8 overflow-hidden">
 
                 <img
                   src={item.image}

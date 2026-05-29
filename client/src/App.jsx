@@ -2,7 +2,7 @@ import AppRoutes from "./routes/AppRoutes";
 
 function App() {
   return (
-    <div className="bg-black min-h-screen text-white">
+    <div className="min-h-screen bg-[#FFF9F9]">
       <AppRoutes />
     </div>
   );

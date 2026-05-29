@@ -89,13 +89,12 @@ const FeaturedProducts = () => {
         </div>
 
         {/* Product Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
 
           {products.map((item) => (
             <div
               key={item.id}
-              className="group bg-[#FFF9F9] rounded-[30px] overflow-hidden hover:shadow-xl transition duration-300"
-            >
+className="group bg-[#FFF9F9] rounded-[30px] overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 flex flex-col h-full border border-transparent hover:border-[#F3D3D8]"            >
 
               {/* Product Image */}
               <div className="relative bg-[#FCEBEC] p-8 h-[320px] flex justify-center items-center">
@@ -106,15 +105,13 @@ const FeaturedProducts = () => {
                 </span>
 
                 {/* Wishlist */}
-                <button className="absolute top-4 right-4 bg-white w-10 h-10 rounded-full flex items-center justify-center shadow hover:text-[#E9899E] transition">
-                  <FiHeart />
+<button className="absolute top-4 right-4 bg-white w-10 h-10 rounded-full flex items-center justify-center shadow hover:text-[#E9899E] hover:scale-110 transition duration-300">                  <FiHeart />
                 </button>
 
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-[220px] object-contain group-hover:scale-110 transition duration-300"
-                />
+               <img
+  src={item.image}
+  alt={item.title}
+className="w-[180px] md:w-[200px] lg:w-[220px] object-contain group-hover:scale-110 transition-all duration-500"/>
 
               </div>
 
@@ -137,7 +134,7 @@ const FeaturedProducts = () => {
 
                 </div>
 
-                <button className="w-full bg-[#E9899E] hover:bg-[#d87086] transition text-white py-3 rounded-xl flex justify-center items-center gap-2 font-medium">
+                <button className="w-full bg-[#E9899E] hover:bg-[#d87086] hover:scale-[1.02] transition-all duration-300 text-white py-3 rounded-xl flex justify-center items-center gap-2 font-medium mt-auto shadow-md">
 
                   <FiShoppingBag />
                   Add To Cart
